@@ -1,0 +1,12 @@
+{
+  "id": "anirest-animelhd",
+  "name": "AniREST · AnimeLHD",
+  "description": "Proveedor de AnimeLHD servido por AniREST (https://github.com/Rep4ir/AniREST).",
+  "manifestURI": "https://raw.githubusercontent.com/Rep4ir/anime/refs/heads/main/extensions/animelatinohd/manifest.json",
+  "version": "1.1.0",
+  "author": "AniREST",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "es",
+  "payload": "https://raw.githubusercontent.com/Rep4ir/anime/refs/heads/main/extensions/animelatinohd/seanime-extensions/extensions/animelatinohd/index.ts"
+}
